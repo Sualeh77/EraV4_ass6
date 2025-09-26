@@ -1,0 +1,17 @@
+[project]
+name = "train-deploy-mnist-lit"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "lightning>=2.5.5",
+    "matplotlib>=3.10.6",
+    "pandas>=2.3.2",
+    "rich>=14.1.0",
+    "tensorboard>=2.20.0",
+    "torch>=2.8.0",
+    "torchmetrics>=1.8.2",
+    "torchsummary>=1.5.1",
+    "torchvision>=0.23.0",
+]

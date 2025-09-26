@@ -1,0 +1,153 @@
+2025-09-26 21:30:34 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 1 VAL   - Loss: 2.3086, Acc: 0.0469, F1: 0.009
+2025-09-26 21:30:47 |     INFO | on_train_start:102 | ================================================================================
+2025-09-26 21:30:47 |     INFO | on_train_start:103 | 🚀 Starting Lightning experiment: step3
+2025-09-26 21:30:47 |     INFO | on_train_start:104 | 📁 Experiment directory: logs/step3
+2025-09-26 21:30:47 |     INFO | on_train_start:105 | 💾 Log file: logs/step3/training.log
+2025-09-26 21:30:47 |     INFO | on_train_start:106 | ================================================================================
+2025-09-26 21:30:47 |     INFO | _log_model_info:120 | 📋 Detailed Model Summary:
+2025-09-26 21:30:47 |     INFO | _log_model_info:121 | ------------------------------------------------------------
+2025-09-26 21:30:47 |     INFO | _log_model_info:127 |    Total Parameters: 7,506
+2025-09-26 21:30:47 |     INFO | _log_model_info:128 |    Trainable Parameters: 7,506
+2025-09-26 21:30:47 |     INFO | _log_model_info:129 |    Non-trainable Parameters: 0
+2025-09-26 21:30:47 |  WARNING | _log_model_info:144 | Could not generate model summary: slow_conv2d_forward_mps: input(device='cpu') and weight(device=mps:0')  must be on the same device
+2025-09-26 21:30:47 |     INFO | _log_model_info:152 | ------------------------------------------------------------
+2025-09-26 21:30:47 |     INFO | _log_training_config:159 | ⚙️ Training Configuration:
+2025-09-26 21:30:47 |     INFO | _log_training_config:160 |    Device: mps:0
+2025-09-26 21:30:47 |     INFO | _log_training_config:161 |    Accelerator: <lightning.pytorch.accelerators.mps.MPSAccelerator object at 0x117d07b60>
+2025-09-26 21:30:47 |     INFO | _log_training_config:162 |    Max Epochs: 20
+2025-09-26 21:30:47 |     INFO | _log_training_config:163 |    Learning Rate: 0.0015
+2025-09-26 21:30:47 |     INFO | _log_training_config:164 |    Weight Decay: 0.0001
+2025-09-26 21:30:47 |     INFO | _log_training_config:168 | 📊 Data Transforms:
+2025-09-26 21:30:47 |     INFO | _log_training_config:169 |    Training Transforms:
+2025-09-26 21:30:47 |     INFO | _log_training_config:171 |      1. Resize(size=(28, 28), interpolation=bilinear, max_size=None, antialias=True)
+2025-09-26 21:30:47 |     INFO | _log_training_config:171 |      2. RandomRotation(degrees=[-7.0, 7.0], interpolation=nearest, expand=False, fill=0)
+2025-09-26 21:30:47 |     INFO | _log_training_config:171 |      3. RandomApply(
+    p=0.15
+    RandomAffine(degrees=[0.0, 0.0], translate=(0.02, 0.02))
+)
+2025-09-26 21:30:47 |     INFO | _log_training_config:171 |      4. ToTensor()
+2025-09-26 21:30:47 |     INFO | _log_training_config:171 |      5. Normalize(mean=(0.1307,), std=(0.3081,))
+2025-09-26 21:30:47 |     INFO | _log_training_config:197 | 🔧 Optimizer Configuration:
+2025-09-26 21:30:47 |     INFO | _log_training_config:198 |    Optimizer: AdamW
+2025-09-26 21:30:47 |     INFO | _log_training_config:202 |    Optimizer group 0:
+2025-09-26 21:30:47 |     INFO | _log_training_config:205 |      lr: 0.0015
+2025-09-26 21:30:47 |     INFO | _log_training_config:205 |      betas: (0.9, 0.999)
+2025-09-26 21:30:47 |     INFO | _log_training_config:205 |      eps: 1e-08
+2025-09-26 21:30:47 |     INFO | _log_training_config:205 |      weight_decay: 0.0001
+2025-09-26 21:30:47 |     INFO | _log_training_config:205 |      amsgrad: False
+2025-09-26 21:30:47 |     INFO | _log_training_config:205 |      maximize: False
+2025-09-26 21:30:47 |     INFO | _log_training_config:205 |      foreach: None
+2025-09-26 21:30:47 |     INFO | _log_training_config:205 |      capturable: False
+2025-09-26 21:30:47 |     INFO | _log_training_config:205 |      differentiable: False
+2025-09-26 21:30:47 |     INFO | _log_training_config:205 |      fused: None
+2025-09-26 21:30:47 |     INFO | _log_training_config:205 |      decoupled_weight_decay: True
+2025-09-26 21:30:47 |     INFO | _log_training_config:209 | 📅 Learning Rate Scheduler Configuration:
+2025-09-26 21:30:47 |     INFO | _log_training_config:219 |    Scheduler: ReduceLROnPlateau
+2025-09-26 21:30:47 |     INFO | _log_training_config:220 |    Monitor: val/accuracy
+2025-09-26 21:30:47 |     INFO | _log_training_config:221 |    Frequency: 1
+2025-09-26 21:30:47 |     INFO | _log_training_config:222 |    Interval: epoch
+2025-09-26 21:30:47 |     INFO | _log_training_config:238 |    Scheduler Parameters:
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      factor: 0.3
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      default_min_lr: 1e-06
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      min_lrs: [1e-06]
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      patience: 3
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      cooldown: 1
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      eps: 1e-08
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      last_epoch: 0
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      mode_worse: -inf
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      mode: max
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      threshold: 0.001
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      threshold_mode: rel
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      best: -inf
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      cooldown_counter: 0
+2025-09-26 21:30:47 |     INFO | _log_training_config:240 |      num_bad_epochs: 0
+2025-09-26 21:30:47 |     INFO | _log_dataset_info:269 | 📊 Dataset Information:
+2025-09-26 21:30:47 |     INFO | _log_dataset_info:277 |    Training batches: 1688
+2025-09-26 21:30:47 |     INFO | _log_dataset_info:278 |    Validation batches: 188
+2025-09-26 21:30:47 |     INFO | _log_dataset_info:279 |    Training samples: 54,000
+2025-09-26 21:30:47 |     INFO | _log_dataset_info:280 |    Validation samples: 6,000
+2025-09-26 21:30:47 |     INFO | _log_dataset_info:281 |    Batch size: 32
+2025-09-26 21:30:47 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 1/20 - Starting...
+2025-09-26 21:31:34 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 1 VAL   - Loss: 0.0907, Acc: 0.9738, F1: 0.974
+2025-09-26 21:31:34 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 1 TRAIN - Loss: 0.3429, Acc: 0.9163, F1: 0.916
+2025-09-26 21:31:34 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 2/20 - Starting...
+2025-09-26 21:32:22 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 2 VAL   - Loss: 0.0654, Acc: 0.9782, F1: 0.978
+2025-09-26 21:32:22 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 2 TRAIN - Loss: 0.1036, Acc: 0.9691, F1: 0.969
+2025-09-26 21:32:22 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 3/20 - Starting...
+2025-09-26 21:33:08 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 3 VAL   - Loss: 0.0493, Acc: 0.9848, F1: 0.985
+2025-09-26 21:33:08 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 3 TRAIN - Loss: 0.0791, Acc: 0.9760, F1: 0.976
+2025-09-26 21:33:08 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 4/20 - Starting...
+2025-09-26 21:33:54 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 4 VAL   - Loss: 0.0486, Acc: 0.9832, F1: 0.983
+2025-09-26 21:33:54 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 4 TRAIN - Loss: 0.0698, Acc: 0.9791, F1: 0.979
+2025-09-26 21:33:54 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 5/20 - Starting...
+2025-09-26 21:34:41 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 5 VAL   - Loss: 0.0414, Acc: 0.9865, F1: 0.986
+2025-09-26 21:34:41 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 5 TRAIN - Loss: 0.0627, Acc: 0.9810, F1: 0.981
+2025-09-26 21:34:41 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 6/20 - Starting...
+2025-09-26 21:35:28 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 6 VAL   - Loss: 0.0320, Acc: 0.9900, F1: 0.990
+2025-09-26 21:35:28 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 6 TRAIN - Loss: 0.0572, Acc: 0.9826, F1: 0.982
+2025-09-26 21:35:28 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 7/20 - Starting...
+2025-09-26 21:36:16 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 7 VAL   - Loss: 0.0379, Acc: 0.9873, F1: 0.987
+2025-09-26 21:36:16 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 7 TRAIN - Loss: 0.0517, Acc: 0.9842, F1: 0.984
+2025-09-26 21:36:16 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 8/20 - Starting...
+2025-09-26 21:37:05 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 8 VAL   - Loss: 0.0336, Acc: 0.9903, F1: 0.990
+2025-09-26 21:37:05 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 8 TRAIN - Loss: 0.0500, Acc: 0.9844, F1: 0.984
+2025-09-26 21:37:05 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 9/20 - Starting...
+2025-09-26 21:37:52 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 9 VAL   - Loss: 0.0272, Acc: 0.9913, F1: 0.991
+2025-09-26 21:37:52 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 9 TRAIN - Loss: 0.0466, Acc: 0.9854, F1: 0.985
+2025-09-26 21:37:52 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 10/20 - Starting...
+2025-09-26 21:38:38 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 10 VAL   - Loss: 0.0250, Acc: 0.9923, F1: 0.992
+2025-09-26 21:38:38 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 10 TRAIN - Loss: 0.0441, Acc: 0.9861, F1: 0.986
+2025-09-26 21:38:38 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 11/20 - Starting...
+2025-09-26 21:39:25 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 11 VAL   - Loss: 0.0295, Acc: 0.9905, F1: 0.990
+2025-09-26 21:39:25 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 11 TRAIN - Loss: 0.0448, Acc: 0.9860, F1: 0.986
+2025-09-26 21:39:25 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 12/20 - Starting...
+2025-09-26 21:40:12 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 12 VAL   - Loss: 0.0252, Acc: 0.9910, F1: 0.991
+2025-09-26 21:40:12 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 12 TRAIN - Loss: 0.0421, Acc: 0.9866, F1: 0.987
+2025-09-26 21:40:12 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 13/20 - Starting...
+2025-09-26 21:40:59 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 13 VAL   - Loss: 0.0208, Acc: 0.9933, F1: 0.993
+2025-09-26 21:40:59 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 13 TRAIN - Loss: 0.0413, Acc: 0.9872, F1: 0.987
+2025-09-26 21:40:59 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 14/20 - Starting...
+2025-09-26 21:41:47 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 14 VAL   - Loss: 0.0294, Acc: 0.9897, F1: 0.990
+2025-09-26 21:41:47 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 14 TRAIN - Loss: 0.0403, Acc: 0.9873, F1: 0.987
+2025-09-26 21:41:47 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 15/20 - Starting...
+2025-09-26 21:42:35 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 15 VAL   - Loss: 0.0215, Acc: 0.9928, F1: 0.993
+2025-09-26 21:42:35 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 15 TRAIN - Loss: 0.0383, Acc: 0.9880, F1: 0.988
+2025-09-26 21:42:36 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 16/20 - Starting...
+2025-09-26 21:43:23 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 16 VAL   - Loss: 0.0183, Acc: 0.9935, F1: 0.993
+2025-09-26 21:43:23 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 16 TRAIN - Loss: 0.0362, Acc: 0.9891, F1: 0.989
+2025-09-26 21:43:23 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 17/20 - Starting...
+2025-09-26 21:44:09 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 17 VAL   - Loss: 0.0189, Acc: 0.9932, F1: 0.993
+2025-09-26 21:44:09 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 17 TRAIN - Loss: 0.0363, Acc: 0.9883, F1: 0.988
+2025-09-26 21:44:09 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 18/20 - Starting...
+2025-09-26 21:44:56 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 18 VAL   - Loss: 0.0125, Acc: 0.9955, F1: 0.996
+2025-09-26 21:44:56 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 18 TRAIN - Loss: 0.0269, Acc: 0.9917, F1: 0.992
+2025-09-26 21:44:56 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 19/20 - Starting...
+2025-09-26 21:45:44 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 19 VAL   - Loss: 0.0142, Acc: 0.9948, F1: 0.995
+2025-09-26 21:45:44 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 19 TRAIN - Loss: 0.0257, Acc: 0.9915, F1: 0.991
+2025-09-26 21:45:44 |     INFO | on_train_epoch_start:306 | 🔄 EPOCH 20/20 - Starting...
+2025-09-26 21:46:30 |     INFO | on_validation_epoch_end:336 | 📊 EPOCH 20 VAL   - Loss: 0.0121, Acc: 0.9967, F1: 0.997
+2025-09-26 21:46:30 |     INFO | on_train_epoch_end:317 | 📈 EPOCH 20 TRAIN - Loss: 0.0246, Acc: 0.9921, F1: 0.992
+2025-09-26 21:46:30 |     INFO | on_train_end:374 | ================================================================================
+2025-09-26 21:46:30 |     INFO | on_train_end:375 | ✅ TRAINING COMPLETED
+2025-09-26 21:46:30 |     INFO | on_train_end:376 | ⏱️  Total Duration: 943.10 seconds (15.7 minutes)
+2025-09-26 21:46:30 |     INFO | on_train_end:377 | 📅 End Time: 2025-09-26 21:46:30
+2025-09-26 21:46:30 |     INFO | on_train_end:378 | 🏁 Final Epoch: 21
+2025-09-26 21:46:30 |     INFO | on_train_end:383 | 🏆 Best Model: logs/step3/lightning_checkpoints/mnist-epoch=19-val/accuracy=0.997.ckpt
+2025-09-26 21:46:30 |     INFO | on_train_end:384 | 📊 Best Score: 0.996666669845581
+2025-09-26 21:46:30 |     INFO | on_train_end:387 | ================================================================================
+2025-09-26 21:46:30 |     INFO | _save_metrics_to_json:427 | 💾 Metrics saved to: logs/step3/metrics.json
+2025-09-26 21:46:30 |     INFO | on_train_end:393 | 💾 All logs saved to: logs/step3
+2025-09-26 21:46:30 |     INFO | on_train_end:394 | 📄 Training log: logs/step3/training.log
+2025-09-26 21:46:30 |     INFO | on_train_end:395 | 📊 Metrics JSON: logs/step3/metrics.json
+2025-09-26 21:46:30 |     INFO | on_train_end:396 | 🔍 Model info: logs/step3/model_info.txt
+2025-09-26 21:48:10 |     INFO | on_test_epoch_end:350 | ==================================================
+2025-09-26 21:48:10 |     INFO | on_test_epoch_end:351 | 🧪 FINAL TEST RESULTS:
+2025-09-26 21:48:10 |     INFO | on_test_epoch_end:352 | ------------------------------
+2025-09-26 21:48:10 |     INFO | on_test_epoch_end:357 |    Test Accuracy_Step: 1.000
+2025-09-26 21:48:10 |     INFO | on_test_epoch_end:357 |    Test Loss: 0.0209
+2025-09-26 21:48:10 |     INFO | on_test_epoch_end:357 |    Test Accuracy_Epoch: 0.993
+2025-09-26 21:48:10 |     INFO | on_test_epoch_end:357 |    Test Precision: 0.993
+2025-09-26 21:48:10 |     INFO | on_test_epoch_end:357 |    Test Recall: 0.993
+2025-09-26 21:48:10 |     INFO | on_test_epoch_end:357 |    Test F1_Score: 0.993
+2025-09-26 21:48:10 |     INFO | on_test_epoch_end:357 |    Test Accuracy: 0.993
+2025-09-26 21:48:10 |     INFO | on_test_epoch_end:359 | ==================================================
