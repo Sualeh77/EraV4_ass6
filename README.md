@@ -11,8 +11,8 @@ This document presents a comprehensive analysis of CNN architectures and optimiz
 
 | Experiment | Model Params | Best Val Acc (%) | Final Train Acc (%) | Final Val Acc (%) | Target Met | Duration (min) | Optimizer | Scheduler | Key Changes |
 |------------|-------------|------------------|--------------------|--------------------|------------|----------------|-----------|-----------|-------------|
-| **Step 1** | 7,574 | 98.93 | 99.2 | 98.87 | ❌ | 8.3 | Adam | None | Basic CNN Architecture |
-| **Step 2** | 7,574 | 99.23 | 99.2 | 99.16 | ❌ | 8.3 | Adam | None | + Image Augmentation |
+| **Step 1** | 7,574 | 99.04 | 99.2 | 98.87 | ❌ | 8.3 | Adam | None | Basic CNN Architecture |
+| **Step 2** | 7,574 | 99.08 | 99.2 | 99.08 | ❌ | 8.3 | Adam | None | + Image Augmentation |
 | **Step 3** | 7,574 | **99.67** | 99.2 | 99.67 | ✅ | 15.5 | **AdamW** | **ReduceLROnPlateau** | + Optimizer & Scheduler |
 
 ### Key Insights:
@@ -63,7 +63,7 @@ class MnistFullyCNNSmaller8kParams(nn.Module):
 8. **Correct MaxPooling Location**: Optimized pooling placement for feature extraction
 
 **Results:**
-- Best Validation Accuracy: **98.93%**
+- Best Validation Accuracy: **99.04%**
 - Final Training Accuracy: 99.2%
 - Final Validation Accuracy: 98.87%
 - Duration: 8.3 minutes
@@ -84,9 +84,9 @@ The basic architecture provided a solid foundation but lacked the regularization
 9. **Image Augmentation**: Added rotation (±7°) and affine transforms for better generalization
 
 **Results:**
-- Best Validation Accuracy: **99.23%**
+- Best Validation Accuracy: **99.08%**
 - Final Training Accuracy: 99.2%
-- Final Validation Accuracy: 99.16%
+- Final Validation Accuracy: 99.08%
 - Duration: 8.3 minutes
 - Improvement: +0.30% over Step 1
 - Status: ❌ **Still below 99.4% target**
